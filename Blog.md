@@ -108,3 +108,19 @@ Without an AI Gateway, you have no idea who's spending what. The bill arrives as
 
 With virtual keys already in place, this comes for free: every request is tagged to the team that made it. You get a clear breakdown — tokens used, cost incurred, and which model was called - per team, without any extra instrumentation.
 
+
+## 4. Guardrails
+
+A request sent to an LLM might contain a prompt-injection attempt or another attack that you want to block. And sometimes the request itself is harmless, but the response contains names, addresses, SSNs, credit card numbers, or other sensitive information that shouldn't be exposed.
+
+An AI Gateway handles this in three ways:
+
+    Basic guardrails - applied to both requests and responses. These can detect keywords, patterns, or sensitive data and either reject the request/response or mask the data before it moves further.
+
+    Moderation endpoints - intercept prompts and responses to detect and block harmful content before it reaches the LLM or the user, through a unified API route like /v1/moderations.
+
+    Advanced guardrails - custom logic built for your domain, either hand-coded or a small model trained on your own examples. For example, a financial application might apply additional checks to detect potentially fraudulent transactions or prevent sensitive financial information from being exposed.
+
+The gateway acts as a single, central moderation point instead of every agent implementing and maintaining its own security and safety checks
+
+Some popular guardrail providers integrated with LiteLLM are Presidio (Microsoft), AWS Bedrock Guardrails, and Lakera AI.
