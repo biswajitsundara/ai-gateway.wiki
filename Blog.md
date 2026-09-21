@@ -100,3 +100,11 @@ Virtual keys make this easier to manage. An AI Gateway can associate each team o
 Before a request reaches the LLM provider, the gateway checks the key's policy. If one team hits its limit, its requests can be throttled or blocked, while other teams continue operating normally.
 
 This creates isolation at the AI traffic layer - a single misbehaving agent doesn't consume the capacity of everyone else.
+
+
+## 3. Usage Cost Tracking
+
+Without an AI Gateway, you have no idea who's spending what. The bill arrives as one number, and figuring out which team, feature, or agent caused it means digging through logs after the fact.
+
+With virtual keys already in place, this comes for free: every request is tagged to the team that made it. You get a clear breakdown — tokens used, cost incurred, and which model was called - per team, without any extra instrumentation.
+
