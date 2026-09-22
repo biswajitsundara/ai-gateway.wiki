@@ -124,3 +124,6 @@ An AI Gateway handles this in three ways:
 The gateway acts as a single, central moderation point instead of every agent implementing and maintaining its own security and safety checks
 
 Some popular guardrail providers integrated with LiteLLM are Presidio (Microsoft), AWS Bedrock Guardrails, and Lakera AI.
+
+
+## Prompt Caching
