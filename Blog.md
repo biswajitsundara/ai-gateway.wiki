@@ -127,3 +127,4 @@ Some popular guardrail providers integrated with LiteLLM are Presidio (Microsoft
 
 
 ## Prompt Caching
+## Tool Gateway
